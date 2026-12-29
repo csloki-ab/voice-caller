@@ -1,5 +1,8 @@
 # voice-caller
 
+> **Note (December 2026):** the scheduling and request side of this project has since been migrated
+> to a new setup, and that code is private. This repo is only the phone agent.
+
 An outbound voice agent that phones restaurants and works out what the kitchen can actually make
 against a strict diet. It dials during local business hours, holds a real conversation with whoever
 picks up, and returns what is safe to order and why.
